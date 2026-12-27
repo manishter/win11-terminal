@@ -46,23 +46,23 @@ It is not a copy of the command line. Each tab runs the real `cmd.exe` or PowerS
 <div align="center">
 
 **Hacker Green, the default theme**
-<img src="screenshots/terminal.png" alt="Win11 Terminal with three tabs, the Hacker Green theme and a Kali-style prompt" width="900">
+<img src="screenshots/terminal.png" alt="Win11 Terminal on Windows 10 with Command Prompt, PowerShell and Git Bash tabs, the new-tab menu and the Hacker Green theme" width="900">
 
 <br><br>
 
 | Matrix | Amber CRT |
 |:---:|:---:|
-| <img src="screenshots/theme-matrix.png" alt="Matrix theme: green text on black with bright ANSI colours" width="440"> | <img src="screenshots/theme-amber-crt.png" alt="Amber CRT theme: amber text like an old monitor" width="440"> |
+| <img src="screenshots/theme-matrix.png" alt="Matrix theme: bright green text on black" width="440"> | <img src="screenshots/theme-amber-crt.png" alt="Amber CRT theme: amber text like an old monitor" width="440"> |
 
 | Cyber Blue | Red Team |
 |:---:|:---:|
 | <img src="screenshots/theme-cyber-blue.png" alt="Cyber Blue theme: cyan text on dark blue" width="440"> | <img src="screenshots/theme-red-team.png" alt="Red Team theme: red text on black" width="440"> |
 
-| Full-screen programs (vim) | Settings |
+| Windows PowerShell | Settings |
 |:---:|:---:|
-| <img src="screenshots/vim.png" alt="The vim editor with syntax colours running in a Win11 Terminal tab" width="440"> | <img src="screenshots/settings.png" alt="Settings window with profile, colour scheme, font, cursor and opacity options" width="380"> |
+| <img src="screenshots/powershell.png" alt="Windows PowerShell running in a Win11 Terminal tab" width="440"> | <img src="screenshots/settings.png" alt="Settings window with profile, colour scheme, font, cursor and opacity options" width="380"> |
 
-<sub>Screenshots were taken with the app running on Linux, so the tabs show Bash and Python. On Windows, new tabs open Command Prompt by default.</sub>
+<sub>Screenshots taken on Windows 10.</sub>
 
 </div>
 
@@ -172,7 +172,7 @@ Yes. In Settings, choose the <b>Campbell</b> colour scheme for the classic Windo
 <details>
 <summary><b>Does it work on Linux or macOS?</b></summary>
 
-It has a Linux and macOS mode that helps with development, and the screenshots above were taken that way. It is built for Windows.
+It has a Linux and macOS mode that helps with development, but it is built for Windows.
 </details>
 
 ## 👤 Author
