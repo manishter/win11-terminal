@@ -38,8 +38,8 @@ It is not a copy of the command line. Each tab runs the real `cmd.exe` or PowerS
 | 💀 | **Kali-style prompt** | Command Prompt tabs get a `┌──(you@pc)-[folder]` prompt. One switch turns it off |
 | 🌈 | **Full colour** | 16, 256 and 24-bit colours, and full-screen programs such as `vim` and `less` |
 | 🔍 | **Find in the output** | `Ctrl+Shift+F` searches the current tab, including what has scrolled away |
-| 🪟 | **Opacity, zoom and full screen** | See-through window, `Ctrl` + mouse wheel zoom, and `F11` |
-| 🪶 | **One file** | Python standard library only (`tkinter` and `ctypes`) |
+| 👁️ | **Opacity, zoom and full screen** | See-through window, `Ctrl` + mouse wheel zoom, and `F11` |
+| 📄 | **One file** | Python standard library only (`tkinter` and `ctypes`) |
 
 ## 📸 Screenshots
 
